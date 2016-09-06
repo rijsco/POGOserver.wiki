@@ -1,4 +1,3 @@
-Welcome to the POGOserver wiki!
 ````
                               ______ _____ _____ _____                               
                               | ___ \  _  |  __ \  _  |                              
